@@ -1,42 +1,113 @@
-# Smart Home Automation Simulator
+🏠 Smart Home Automation System
 
-A Java 21 console-based Smart Home OOP project built with Maven.
+A Java-based Smart Home Automation System designed to simulate and manage smart household devices through an interactive desktop dashboard.
 
-## Requirements
-- JDK 21 or newer
-- Apache NetBeans (Maven support)
+The project demonstrates Object-Oriented Programming (OOP) principles through device management, automation modes, scheduling, security monitoring, and energy consumption reporting.
 
-## Open in NetBeans
-1. Extract `SmartHomeProject.zip`.
-2. In NetBeans choose **File > Open Project**.
-3. Select the extracted `SmartHomeProject` folder (the folder containing `pom.xml`).
-4. Open `Main.java` under `Source Packages > com.mycompany.smarthomeproject`.
-5. Right-click `Main.java` and choose **Run File**, or right-click the project and choose **Run**.
+"Smart Home Banner" (assets/banner.png)
 
-## Run from a terminal
-From the project folder:
+✨ Features
 
-```powershell
-mvn clean compile
+- Device Management: Control lights, air conditioners, smart TVs, and door locks.
+- Night Mode: Apply predefined nighttime device settings.
+- Away Mode: Secure the home and turn off other devices.
+- Temperature Control: Configure and automate AC temperature settings.
+- TV Control: Manage TV volume.
+- Device Scheduling: Schedule device operations.
+- Activity Logging: Track device activities.
+- Security Monitoring: Generate and display security alerts.
+- Energy Reports: Estimate device energy consumption.
+- Usage Statistics: Monitor device usage.
+- Interactive Dashboard: Manage the system through a graphical interface.
+
+🛠️ Technologies
+
+- Java 21
+- Java Swing
+- Apache Maven
+- Object-Oriented Programming
+- Java Collections Framework
+- Java Concurrency Utilities
+
+🧠 OOP Concepts
+
+The project demonstrates:
+
+- Encapsulation: Protecting device data using private attributes and controlled access.
+- Inheritance: Sharing common device behavior through the "SmartDevice" base class.
+- Polymorphism: Handling different device types through a common parent reference.
+- Abstraction: Defining common behavior through an abstract device class.
+- Method Overriding: Implementing device-specific behavior.
+
+📂 Project Structure
+
+SmartHomeProject/
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/mycompany/smarthomeproject/
+│               ├── ActivityLog.java
+│               ├── AirConditioner.java
+│               ├── Dashboard.java
+│               ├── DeviceSchedule.java
+│               ├── Light.java
+│               ├── Main.java
+│               ├── SecurityAlert.java
+│               ├── SmartDevice.java
+│               ├── SmartHome.java
+│               ├── SmartLock.java
+│               └── SmartTV.java
+├── pom.xml
+├── README.md
+└── .gitignore
+
+▶️ Getting Started
+
+Prerequisites
+
+- Java JDK 21
+- Apache Maven
+
+Run the Project
+
+Clone the repository:
+
+git clone https://github.com/abdullahnabil308-stack/SmartHome-Automation-Java.git
+
+Navigate to the project directory:
+
+cd SmartHome-Automation-Java
+
+Build the project:
+
+mvn clean package
+
+Run the application:
+
 java -cp target/classes com.mycompany.smarthomeproject.Main
-```
 
-On Windows, if Maven is not on PATH, run Maven through the Maven installation bundled with NetBeans, then run the Java command above.
+🖥️ Screenshots
 
-## Features
-- Device management: lights, air conditioner, smart TV, smart door lock
-- OOP: abstraction, inheritance, encapsulation, polymorphism
-- Night Mode and Away Mode
-- Activity log persisted to `activity_log.txt`
-- Door-unlock security alerts persisted to `security_alerts.txt`
-- Security dashboard
-- Estimated energy report (illustrative wattage, not real meter readings)
-- Temperature automation
-- Runtime device scheduling (schedules are not persisted after the program exits)
-- Device usage statistics (counters reset when the program restarts)
+Screenshots of the application dashboard and device control interfaces will be added here.
 
-## Notes
-- The scheduler runs every second while the application is open.
-- Schedule times use the computer's local 24-hour clock (`HH:mm`).
-- A schedule entered for a time that has already passed will run immediately.
-- The usage counters are in-memory session counters and reset on restart.
+🎯 Project Objective
+
+The objective is to apply Java OOP concepts in a practical desktop application while demonstrating modular design, device management, automation logic, and graphical user interface development.
+
+🚀 Future Improvements
+
+- Real IoT hardware integration.
+- Remote device control.
+- Database persistence.
+- User authentication.
+- Advanced automation rules.
+
+👨‍💻 Author
+
+Abdullah Nabil
+
+GitHub: "abdullahnabil308-stack" (https://github.com/abdullahnabil308-stack)
+
+---
+
+Developed as a Java Object-Oriented Programming project.
