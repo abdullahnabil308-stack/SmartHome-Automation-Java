@@ -1,0 +1,10 @@
+target/
+*.class
+.idea/
+.vscode/
+*.log
+.DS_Store
+
+activity_log.txt
+run-log.txt
+security_alerts.txt
